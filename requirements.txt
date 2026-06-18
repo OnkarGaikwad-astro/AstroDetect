@@ -1,0 +1,15 @@
+streamlit
+plotly
+torch
+scikit-learn
+numpy
+pandas
+scipy
+astropy
+lightkurve
+PyWavelets
+xgboost
+fastapi
+uvicorn
+python-multipart
+joblib
